@@ -83,3 +83,20 @@ Below, we have our basic map. I'll be referring to it for convenience sake.
  
 ![Map Player Spawns](https://i.imgsafe.org/0d8e6d737b.jpeg)
 
+## Sixth Step - Adding Waitrooms
+- Waitrooms are part of default battle arena and you can find out how to disable that option on their [wiki](http://wiki.battleplugins.org/BattleArena/WaitRooms).
+- Since I personally like the functionality added by waitrooms, they have been included by default and as a result have to be set up.
+- move to the location of your red team's waitroom and use:
+- "/tow alter myArena waitroom 1"
+- Note that you can either have 1 waitroom for both teams or two separate waitrooms. If you would like 2 waitrooms go to the second location for the blue team and use:
+- "/tow alter myArena waitroom 2"
+- Now you have successfully added 2 waitrooms.
+
+## You SHOULD be done...
+- I won't lie, setting up one of my arena's is a bit of an in-depth process. At first it will probably take a long time to get used to it but after a while you should be able to add one in about 5 minutes. 
+- Use "/tow check myArena" to get a list of all steps that should be included before starting an arena.
+- Once you've check that all the options are "ready", use "/tow join myArena" to join the arena.
+- You will be teleported to the waitroom. If you have enough players, the arena will automatically start, if not, use:
+- "/tow forcestart".
+
+## Have fun!
