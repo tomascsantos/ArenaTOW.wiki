@@ -65,5 +65,21 @@ Below, we have our basic map. I'll be referring to it for convenience sake.
 
 ![Map Player Spawns](https://i.imgsafe.org/0d1c0cf0cf.jpeg)
 
+- When we move to adding the pathpoints for the next blue spawner, only one part of the step changes. Instead of using "/tow add pathpoint blue 1 myArena", you'll use:
+- "/tow add pathpoint blue 2 myArena"
+- now you are referring to "Blue Spawner #2" 
+- Once again you'll keep repeating the command about 10 blocks from each spot all the way to the nexus.
+- Now add pathpoints for "Blue Spawner #3" with:
+- "/tow add pathpoint blue 3 myArena"
+- Now add pathpoints for the red spawners with:
+- "/tow add pathpoint red (location#) myArena"
+- And there! now you've added all of your pathpoints.
+- Note that you can't remove individual pathpoints, you have to remove the spawner they're associated with to clear them all. 
 
+## Fifth Step - Adding Deathrooms
+- The purpose of deathrooms is too have a place for players to wait while their respawn timer is counting down. Therefore, this location should not allow the players to come in contact with dead players of the other team nor live players that are still playing. In the picture below I put the deathrooms outside the area.
+- Use "/tow add deathroom blue myArena" to add the blue one and
+- Use "/tow add deathroom red myArena" to add the red one.
+ 
+![Map Player Spawns](https://i.imgsafe.org/0d8e6d737b.jpeg)
 
