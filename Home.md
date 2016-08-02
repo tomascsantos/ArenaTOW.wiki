@@ -24,18 +24,18 @@ All Nexus, Tower, Minion Spawning and Player spawning locations are up to you! M
 
 ## Commands:
 Note that all commands are prefixed with a customizable keyword that is by default "tow".
-For example: "add Tower [Blue/Red] [Tower#] [Arena_Name]" really means "tow add Tower <Blue/Red> <Tower#> <Arena_Name>"
+For example: "add Tower [Blue/Red] [Tower#] [Arena_Name]" really means "tow add Tower [Blue/Red] [Tower#] [Arena_Name]"
 #### "Add" commands:
-"add Tower <Blue/Red> <Tower#> <Arena_Name>"
-"add spawner <Blue/Red> <Spawner#> <Arena_Name>"
-"add deathroom <Blue/Red> <Arena_Name>"
-"add Nexus <Blue/Red> <Arena_Name>"
+"add Tower [Blue/Red] [Tower#] [Arena_Name]"
+"add spawner [Blue/Red] [Spawner#] [Arena_Name]"
+"add deathroom [Blue/Red] [Arena_Name]"
+"add Nexus [Blue/Red] [Arena_Name]"
 
 #### "Remove" commands:
-"remove Tower <Blue/Red> <Tower#> <Arena_Name>"
-"remove spawner <Blue/Red> <Spawner#> <Arena_Name>"
-"remove deathroom <Blue/Red> <Arena_Name>"
-"remove Nexus <Blue/Red> <Arena_Name>"
+"remove Tower [Blue/Red] [Tower#] [Arena_Name]"
+"remove spawner [Blue/Red] [Spawner#] [Arena_Name]"
+"remove deathroom [Blue/Red] [Arena_Name]"
+"remove Nexus [Blue/Red] [Arena_Name]"
 
 #### "Clear" commands:
 ""
