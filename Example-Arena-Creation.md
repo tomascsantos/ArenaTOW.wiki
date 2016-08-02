@@ -56,6 +56,6 @@ Below, we have our basic map. I'll be referring to it for convenience sake.
 - In the previous command, "blue" refers to the spawner color, and "1" refers to the spawner ID. you just created the first pathpoint for "Blue Spawner #1" that was created earlier. 
 - Move about 10 more blocks down the path to the pale blue "1.2".
 - Use "/tow add pathpoint blue 1 myArena".
-- Notice that the command didn't change but the message displayed did. You have now created the second pathpoint for Blue Spawner #1. 
+- Notice that the command didn't change but the message displayed did. You have now created the second pathpoint for Blue Spawner #1.    
 - Repeat the command above, 10 blocks at a time, all the way to the enemies nexus. Once you've done this you can move on to the next spawner.
 - 
