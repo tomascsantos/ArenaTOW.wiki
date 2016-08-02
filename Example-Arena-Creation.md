@@ -48,6 +48,10 @@ Below, we have our basic map. I'll be referring to it for convenience sake.
 - make sure you labeled each spawner with signs that say something like "blue spawner #1"
 - Now we're going to add 3 red spawners at the 3 red numbers with the following:
 - "/tow add spawner red (location#) myArena"
+- You're now caught up to the below picture:
+
+![Map Player Spawns](https://i.imgsafe.org/0d0ac23443.jpeg)
+
 - Once we've added all of the spawners, its time to add pathpoints.
 - For each spawner, the zombies that come out of it need to know how to get to the opposite team's nexus. To do this we make a sort of breadcrumb trail for them. Note that adding more points will not significantly reduce performance as long as they are between 5-10 blocks apart, however it is better to make them further from each other rather than nearer. That being said, they MUST be within 10 block distance or an error will appear telling you to move closer to the previously placed pathpoint.
 - Lets get started. I will explain the first few in detail then hopefully you'll get the pattern:
@@ -56,6 +60,10 @@ Below, we have our basic map. I'll be referring to it for convenience sake.
 - In the previous command, "blue" refers to the spawner color, and "1" refers to the spawner ID. you just created the first pathpoint for "Blue Spawner #1" that was created earlier. 
 - Move about 10 more blocks down the path to the pale blue "1.2".
 - Use "/tow add pathpoint blue 1 myArena".
-- Notice that the command didn't change but the message displayed did. You have now created the second pathpoint for Blue Spawner #1.    
-- Repeat the command above, 10 blocks at a time, all the way to the enemies nexus. Once you've done this you can move on to the next spawner.
-- 
+- Notice that the command didn't change but the message displayed did. You have now created the second pathpoint for "Blue Spawner #1".    
+- Repeat the command above, 10 blocks at a time, all the way to the enemies nexus. Once you've done this you've caught up to the picture below and can move on to the next spawners.
+
+![Map Player Spawns](https://i.imgsafe.org/0d1c0cf0cf.jpeg)
+
+
+
