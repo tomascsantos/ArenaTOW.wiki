@@ -18,14 +18,6 @@ Entities on the same team don't hurt each other, including players.
 All Nexus, Tower, Minion Spawning and Player spawning locations are up to you! Minions take a path that is marked by you!   
 
 
-## Planned Features
-
-#### - Classes with Abilities
-#### - Scoreboard showing Tower and Nexus Health
-#### - In-Game Shop to upgrade weapon/armor/stats   
-
-
-
 
 
 
