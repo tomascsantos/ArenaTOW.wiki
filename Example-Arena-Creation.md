@@ -1,7 +1,6 @@
 ## How to create an ArenaTOW Arena
 
-Currently there is no Video Tutorial but there will be one included here soon!    
-
+Video Tutorial [here](https://www.youtube.com/watch?v=dDaS4_0cbno&t=49s)
 
 Below, we have our basic map. I'll be referring to it for convenience sake.
 
